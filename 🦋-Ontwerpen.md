@@ -1,6 +1,9 @@
-Tijdens het ontwerpen van dit nieuwe project ben ik begonnen met het maken van een wireflow, om mijn interactie te visualiseren.
+Tijdens het ontwerpen van dit nieuwe project ben ik begonnen met het maken van een wireflow, om mijn interactie te visualiseren. 
 
-// FOTO
+> User story: 
+
+<img width="700" alt="Scherm­afbeelding 2023-12-11 om 02 38 21" src="https://github.com/zainablfz/fix-the-flow-wireflow/assets/144009548/1d8d85ec-164f-4f19-8068-b76dc7c2e28e">
+
 
 
 `State 1`: Het scherm wanneer hij inlaadt. Er zijn buttons te zien waar de categorieën zijn weergegeven om indien gewenst te filteren. 
