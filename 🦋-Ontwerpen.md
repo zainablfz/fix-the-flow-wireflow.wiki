@@ -1,6 +1,6 @@
 Tijdens het ontwerpen van dit nieuwe project ben ik begonnen met het maken van een wireflow, om mijn interactie te visualiseren. 
 
-> User story: 
+> User story: Als buurtbewoner van Amsterdam West wil ik gemakkelijk buurtinitiatieven zoeken waar ik geïnteresseerd in ben door te zoeken en filteren
 
 <img width="700" alt="Scherm­afbeelding 2023-12-11 om 02 38 21" src="https://github.com/zainablfz/fix-the-flow-wireflow/assets/144009548/1d8d85ec-164f-4f19-8068-b76dc7c2e28e">
 
