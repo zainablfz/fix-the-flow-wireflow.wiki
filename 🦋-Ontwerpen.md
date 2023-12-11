@@ -11,3 +11,11 @@ Tijdens het ontwerpen van dit nieuwe project ben ik begonnen met het maken van e
 `State 2`: Wanneer de gebruiker op een (categorie) filter klikt naar keuze.
 
 `State 3`: Op het scherm worden de filterresultaten getoond, waardoor de gebruiker nu gemakkelijk alle initiatieven kan bekijken waar diegene interesse in heeft zonder te lang te hoeven scrollen. 
+
+
+## V2
+
+Uiteindelijk heb ik een tweedejaars student gevraagd om ernaar te kijken en feedback te vragen. Hier heeft zij gezegd als tops dat het goed is dat ik een user story erbij heb geschreven en dat ik een duidelijke beschrijving heb bij elke state. Als tip heb ik gekregen om nog een titel toe te voegen aan mijn wireflow, dus dit heb ik nog gedaan. 
+
+
+// FOTO
